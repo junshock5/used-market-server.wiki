@@ -1,7 +1,7 @@
 ### **블로그 주소** <br/> https://junshock5.tistory.com/category/used-market-server%20Project 
 ### **젠킨스 주소** <br/> http://ec2-13-209-77-87.ap-northeast-2.compute.amazonaws.com:8080/jenkins/job/Used-Market-Server/
 ## **이슈**
-### 1. **다중 서버 환경에서 Session 공유 방법**<br/>https://junshock5.tistory.com/84?category=875035
+### 1. **분산 서버 환경에서 Session 공유 방법**<br/>https://junshock5.tistory.com/84?category=875035
 ### 2. **REST API 정의와 중고거래 프로젝트에 적용하기**<br/>https://junshock5.tistory.com/107?category=875035
 ### 3. **로그인 체크시 Http Status값 효율적으로 설정하기**<br/>https://junshock5.tistory.com/84?category=875035
 ### 4. **swagger 연동을 통한 자동 API 문서 생성하기**<br/>https://junshock5.tistory.com/84?category=875035
